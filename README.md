@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Autonomous All-Terrain Robot 🤖
 
 ## Project Overview
@@ -14,3 +15,6 @@ The robot combines perception, localization, navigation, and control systems to 
 - Terrain adaptability.
 - Intelligent motion control.
 - Autonomous decision-making.
+=======
+# All Terrain Robot
+>>>>>>> be52a74 (Initial commit)
